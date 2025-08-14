@@ -1,0 +1,71 @@
+
+body {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 20px;
+}
+
+.tarjeta-perfil {
+    background-color: white;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 600px;
+    overflow: hidden;
+}
+
+.foto-portada {
+    background-color: #00bcd4;
+    height: 120px;
+    position: relative;
+}
+
+.foto-perfil {
+    width: 120px;
+    height: 120px;
+    border-radius: 30%;
+    border: 4px solid white;
+    position: absolute;
+    bottom: -60px;
+    left: 20px;
+    overflow: hidden;
+}
+
+.foto-perfil img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.contenido-perfil {
+    padding: 80px 20px 20px 20px;
+}
+
+.nombre {
+    font-size: 2em;
+    font-weight: bold;
+    margin: 0;
+}
+
+.ubicacion {
+    color: #555;
+    margin: 5px 0 15px;
+}
+
+.linea-biografia {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+.descripcion {
+    color: #333;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
